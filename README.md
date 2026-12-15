@@ -29,22 +29,22 @@ Total: **1** lines of code across **2** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 85,727 · **Forks**: 9,971 · **Open issues**: 100 · **Contributors**: 3
+- **Stars**: 85,743 · **Forks**: 9,971 · **Open issues**: 101 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 25 · **Closed issues**: 33 · **Open issues**: 67 · **Commits**: 96
+- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 24 · **Closed issues**: 34 · **Open issues**: 67 · **Commits**: 96
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 6 | 0 | 3 | 0 |
-| 360d | 2025-12-19 | 0 | 1 | 12 | 3 | 5 | 1 |
-| last720d | 2024-12-24 | 0 | 1 | 17 | 6 | 25 | 16 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 1 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 1 | 0 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 2 | 1 | 0 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 6 | 1 | 3 | 0 |
+| 360d | 2025-12-20 | 0 | 1 | 12 | 3 | 5 | 1 |
+| last720d | 2024-12-25 | 0 | 1 | 16 | 7 | 25 | 16 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for llm-course lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:51:02Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:44:19Z._
